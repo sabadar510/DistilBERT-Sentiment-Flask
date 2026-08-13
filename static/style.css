@@ -1,0 +1,152 @@
+body {
+
+    background: #f4f7fb;
+
+    font-family: Arial, sans-serif;
+
+}
+
+
+.container {
+
+    max-width: 900px;
+
+    margin-top: 70px;
+
+}
+
+
+.main-card {
+
+    background: white;
+
+    padding: 40px;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.10);
+
+}
+
+
+h1 {
+
+    text-align: center;
+
+    font-weight: 700;
+
+}
+
+
+.subtitle {
+
+    text-align: center;
+
+    color: #777;
+
+    margin-bottom: 35px;
+
+}
+
+
+label {
+
+    font-weight: 600;
+
+    margin-bottom: 10px;
+
+}
+
+
+textarea {
+
+    resize: vertical;
+
+    margin-bottom: 20px;
+
+}
+
+
+.btn-primary {
+
+    width: 100%;
+
+    padding: 12px;
+
+    font-size: 18px;
+
+}
+
+
+.result-box {
+
+    margin-top: 35px;
+
+    padding: 25px;
+
+    background: #f8f9fa;
+
+    border-radius: 15px;
+
+    text-align: center;
+
+}
+
+
+.result-box h2 {
+
+    margin-bottom: 20px;
+
+}
+
+
+.sentiment {
+
+    display: inline-block;
+
+    padding: 12px 35px;
+
+    border-radius: 30px;
+
+    font-size: 24px;
+
+    font-weight: bold;
+
+    margin: 10px 0 20px;
+
+}
+
+
+.positive {
+
+    background: #d1e7dd;
+
+    color: #0f5132;
+
+}
+
+
+.negative {
+
+    background: #f8d7da;
+
+    color: #842029;
+
+}
+
+
+.neutral {
+
+    background: #fff3cd;
+
+    color: #664d03;
+
+}
+
+
+.confidence {
+
+    font-size: 18px;
+
+}
